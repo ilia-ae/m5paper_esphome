@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "repository": "github/m5paper_esphome",
+ "commit": "75d3aa58b51b5aa39683295ab4f510f246995e4b",
+ "ref": "refs/heads/main",
+ "event": "push",
+ "actor": "automation",
+ "workflow": "ci",
+ "job": "checks",
+ "run": {
+  "number": "1",
+  "attempt": "1",
+  "url": "https://forgejo-ha.ilia.ae/github/m5paper_esphome/actions/runs/1"
+ },
+ "runner": "",
+ "tools": {
+  "image": "localhost/ci-ansible:59ec7160825d",
+  "python": "3.13.18",
+  "ansible-core": "2.18.20",
+  "ansible-lint": "26.11.1",
+  "shellcheck": "0.10.0"
+ },
+ "started": "2026-12-09T09:50:30Z",
+ "finished": "2026-12-09T09:50:31Z",
+ "signature": {
+  "required": false,
+  "status": "unchecked",
+  "detail": "signed, but CI_ALLOWED_SIGNERS is empty",
+  "commits_checked": 1,
+  "signers": [],
+  "not_good": [
+   {
+    "commit": "75d3aa58b51b5aa39683295ab4f510f246995e4b",
+    "status": "unchecked",
+    "author": "fedora.ilia.ae <fedora@ilia.ae>",
+    "subject": "Home CI: checks of this repository on the home Forgejo (ci-check: python)"
+   }
+  ],
+  "range_note": null,
+  "ok": true
+ },
+ "checks": [
+  {
+   "name": "python",
+   "command": "ci-check python",
+   "cwd": ".",
+   "exit_code": 0,
+   "result": "pass",
+   "seconds": 0.1,
+   "tail": [
+    "── python: 5 files",
+    "ok    components/bm8563/__init__.py",
+    "ok    components/bm8563/time.py",
+    "ok    components/it8951e/__init__.py",
+    "ok    components/it8951e/display.py",
+    "ok    components/m5paper/__init__.py",
+    "python: 5 files, 0 new failures"
+   ]
+  }
+ ],
+ "result": "pass",
+ "reasons": []
+}
